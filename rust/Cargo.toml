@@ -12,7 +12,7 @@ flutter_rust_bridge = "=2.11.1"
 automerge = { version = "0.6.1", features = ["optree-visualisation"]}
 anyhow = "1.0.99"
 sha2 = "0.10.9"
-zrt-client-sdk = { git = "https://github.com/zero-art-rs/client-sdk.git", rev = "7a16b75c2db5df5f24c45b31474efcc2d22d1d31" }
+zrt-client-sdk = { git = "https://github.com/zero-art-rs/client-sdk.git", rev = "2ff1160ae4ad314b7e5d8ff17be4f36869ce7691" }
 # One ref for every core crate, the same as client-sdk's: cargo treats each git ref as a
 # separate source, and this crate passes cortado types to and from client-sdk.
 zrt-zk = { git = "https://github.com/zero-art-rs/core.git", rev = "b84316dfc7ab74588f007842d68ec75e3774b9bc" }
